@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Credits &amp; Work — Robert Littwin</title>
+<meta name="description" content="Every album, score, film, special, show, and shoot by Robert Littwin — with links to hear and see the work.">
+<meta property="og:title" content="Credits &amp; Work — Robert Littwin">
+<meta property="og:description" content="Every album, score, film, special, show, and shoot — with links to hear and see the work.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://robertlittwin.com/credits.html">
+<meta name="theme-color" content="#0e0f12">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+  :root{
+    --bg:#0e0f12; --bg2:#16181d; --panel:#1c1f26;
+    --ink:#eceae4; --ink-dim:#9a9890;
+    --accent:#e8b64c; --accent-soft:rgba(232,182,76,.14);
+    --line:rgba(236,234,228,.09);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .mono{font-family:'SF Mono','Cascadia Code',Menlo,Consolas,monospace}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(14,15,18,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo img{height:44px;width:auto}
+  .nav-links{display:flex;gap:26px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim)}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-links a.active{color:var(--accent)}
+  .nav-cta{border:1px solid var(--accent);color:var(--accent);padding:8px 18px;border-radius:3px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;transition:.2s}
+  .nav-cta:hover{background:var(--accent);color:#0e0f12}
+
+  header{padding:90px 0 60px;position:relative;overflow:hidden}
+  header::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 320px at 20% 0%, var(--accent-soft), transparent 65%)}
+  header .wrap{position:relative}
+  .kicker{color:var(--accent);letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;margin-bottom:18px}
+  h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.08;font-weight:700}
+  .intro{margin-top:18px;color:var(--ink-dim);max-width:60ch}
+  .toc{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+  .toc a{border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-dim);transition:.2s}
+  .toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+  section{padding:70px 0;border-top:1px solid var(--line)}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:38px;flex-wrap:wrap;gap:10px}
+  h2{font-size:1.6rem;font-weight:700}
+  .sec-num{color:var(--ink-dim);font-size:.75rem;letter-spacing:.2em}
+
+  .album-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
+  .album{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+  .album:hover{border-color:rgba(232,182,76,.5);transform:translateY(-3px)}
+  .album .art{aspect-ratio:1/1;overflow:hidden;background:#191c22}
+  .album .art img{width:100%;height:100%;object-fit:cover}
+  .album .body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column}
+  .album h3{font-size:.98rem;line-height:1.3}
+  .album .artist{color:var(--accent);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+  .album .roles{color:var(--ink-dim);font-size:.8rem;margin-top:8px;flex:1}
+  .album .listen{margin-top:12px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+  .album .listen.pending{color:var(--ink-dim)}
+
+  .row-credit{display:grid;grid-template-columns:1fr auto auto;gap:18px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+  .row-credit:last-of-type{border-bottom:none}
+  .row-credit h3{font-size:1.05rem}
+  .row-credit h3 em{font-style:normal;color:var(--accent)}
+  .row-credit .roles{color:var(--ink-dim);font-size:.85rem;margin-top:2px}
+  .row-credit .year{color:var(--accent);font-size:.78rem;letter-spacing:.1em}
+  .row-credit .go{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(232,182,76,.35);padding:6px 14px;border-radius:3px;transition:.2s;white-space:nowrap}
+  .row-credit .go:hover{background:var(--accent);color:#0e0f12}
+  .row-credit .go.pending{color:var(--ink-dim);border-color:var(--line);pointer-events:none}
+  @media(max-width:700px){.row-credit{grid-template-columns:1fr;gap:8px}}
+
+  .band{background:var(--bg2);border-radius:8px;border:1px solid var(--line);padding:36px 40px;display:grid;grid-template-columns:200px 1fr;gap:30px;align-items:center;margin-bottom:14px}
+  .band img{border-radius:6px}
+  .band h3{font-size:1.25rem;margin-bottom:6px}
+  .band p{color:var(--ink-dim);font-size:.92rem;max-width:58ch}
+  .band .links{margin-top:14px;display:flex;gap:12px;flex-wrap:wrap}
+  .band .links a{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(232,182,76,.35);padding:7px 15px;border-radius:3px;transition:.2s}
+  .band .links a:hover{background:var(--accent);color:#0e0f12}
+  @media(max-width:760px){.band{grid-template-columns:1fr}}
+
+  .photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .photo-grid figure{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:3/2}
+  .photo-grid img{width:100%;height:100%;object-fit:cover;transition:.35s}
+  .photo-grid figure:hover img{transform:scale(1.05)}
+  .photo-grid figcaption{position:absolute;left:10px;bottom:8px;font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;background:rgba(14,15,18,.72);padding:4px 9px;border-radius:3px;color:#d8d5cc}
+  @media(max-width:700px){.photo-grid{grid-template-columns:repeat(2,1fr)}}
+
+  .cta{text-align:center;padding:90px 0}
+  .cta h2{font-size:clamp(1.8rem,3.6vw,2.5rem);margin-bottom:16px}
+  .cta p{color:var(--ink-dim);margin-bottom:30px}
+  .btn-solid{display:inline-block;background:var(--accent);color:#0e0f12;font-weight:700;padding:14px 30px;border-radius:3px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;transition:.2s}
+  .btn-solid:hover{filter:brightness(1.1)}
+
+  footer{border-top:1px solid var(--line);padding:34px 0;color:var(--ink-dim);font-size:.8rem}
+  footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}
+  footer .socials{display:flex;gap:20px}
+  footer a:hover{color:var(--accent)}
+  footer .sig img{height:40px;width:auto;opacity:.8}
+  @media(max-width:700px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap nav-inner">
+  <a class="logo" href="index.html"><img src="assets/signature_white.png" alt="Rob Littwin"></a>
+  <div class="nav-links">
+    <a href="index.html#services">Services</a><a href="index.html#work">Work</a><a href="index.html#photos">Photos</a><a class="active" href="credits.html">Credits</a>
+  </div>
+  <a class="nav-cta" href="index.html#contact">Hire Me</a>
+</div></nav>
+
+<header><div class="wrap">
+  <div class="kicker mono">The full discography &amp; filmography</div>
+  <h1>Credits &amp; Work</h1>
+  <p class="intro">Every album, score, film, special, show, and shoot — with links so you can hear and see the work for yourself.</p>
+  <div class="toc mono">
+    <a href="#albums">Albums &amp; Scores</a><a href="#podcast">Podcast</a><a href="#film">Film &amp; TV</a><a href="#specials">Comedy Specials</a><a href="#shows">Ongoing Shows</a><a href="#photography">Photography</a>
+  </div>
+</div></header>
+
+<section id="albums"><div class="wrap">
+  <div class="sec-head"><h2>Albums, Singles &amp; Scores</h2><span class="sec-num mono">01 — AUDIO</span></div>
+  <div class="album-grid">
+    <a class="album" href="https://open.spotify.com/album/78qnJyM9yo63NdcSkl4IwJ" target="_blank" rel="noopener">
+      <div class="art"><img src="assets/khaos.jpg" alt="Khaos cover"></div>
+      <div class="body"><h3>Khaos</h3><div class="artist">K.J. Whitehead · 2022</div><div class="roles">Producer · Recording · Mixing</div><div class="listen">Listen on Spotify →</div></div>
+    </a>
+    <a class="album" href="https://hopelittwin.com/music" target="_blank" rel="noopener">
+      <div class="art"><img src="assets/hollow.jpg" alt="Hollow cover"></div>
+      <div class="body"><h3>Hollow</h3><div class="artist">Hope Littwin · 2020</div><div class="roles">Mixing · Mastering</div><div class="listen">hopelittwin.com →</div></div>
+    </a>
+    <a class="album" href="#">
+      <div class="art"><img src="assets/haggard.jpg" alt="The Haggard Unicorn cover"></div>
+      <div class="body"><h3>The Haggard Unicorn</h3><div class="artist">K.J. Whitehead · 2020</div><div class="roles">Producer · Recording · Mixing</div><div class="listen pending">Link coming</div></div>
+    </a>
+    <a class="album" href="#">
+      <div class="art"><img src="assets/cominghome.jpg" alt="Coming Home Soon cover"></div>
+      <div class="body"><h3>Coming Home Soon</h3><div class="artist">Levi Shrader · 2019</div><div class="roles">Producer · Recording · Mixing</div><div class="listen pending">Link coming</div></div>
+    </a>
+    <a class="album" href="https://hopelittwin.bandcamp.com/album/a-rebel-in-venus-soundtrack" target="_blank" rel="noopener">
+      <div class="art"><img src="assets/rebelvenus.jpg" alt="A Rebel In Venus cover"></div>
+      <div class="body"><h3>A Rebel In Venus <span style="color:var(--ink-dim)">(Score)</span></h3><div class="artist">Alma Dance Theater · 2018</div><div class="roles">Recording · Mixing · Mastering</div><div class="listen">Listen on Bandcamp →</div></div>
+    </a>
+    <a class="album" href="https://hopelittwin.bandcamp.com/album/wild-beast" target="_blank" rel="noopener">
+      <div class="art"><img src="assets/wildbeast.jpg" alt="Wild Beast cover"></div>
+      <div class="body"><h3>Wild Beast</h3><div class="artist">Hope Littwin · 2017</div><div class="roles">Engineering</div><div class="listen">Listen on Bandcamp →</div></div>
+    </a>
+    <a class="album" href="#">
+      <div class="art"><img src="assets/1968.jpg" alt="1968 The Musical poster"></div>
+      <div class="body"><h3>1968: The Musical <span style="color:var(--ink-dim)">(OST)</span></h3><div class="artist">Original Cast · 2017</div><div class="roles">Recording · Mixing</div><div class="listen pending">Link coming</div></div>
+    </a>
+    <a class="album" href="https://hopelittwin.bandcamp.com/album/husk" target="_blank" rel="noopener">
+      <div class="art"><img src="assets/husk.jpg" alt="HUSK cover"></div>
+      <div class="body"><h3>HUSK</h3><div class="artist">Hope Littwin · 2016</div><div class="roles">Engineering</div><div class="listen">Listen on Bandcamp →</div></div>
+    </a>
+    <a class="album" href="#">
+      <div class="art"><img src="assets/blackcarriage.jpg" alt="Black Carriage / White Heart cover"></div>
+      <div class="body"><h3>Black Carriage / White Heart <span style="color:var(--ink-dim)">(Score)</span></h3><div class="artist">Alma Dance Theater · 2016</div><div class="roles">Recording · Mixing</div><div class="listen pending">Link coming</div></div>
+    </a>
+    <a class="album" href="#">
+      <div class="art"><img src="assets/cask.jpg" alt="CASK cover"></div>
+      <div class="body"><h3>Cask <span style="color:var(--ink-dim)">(Score)</span></h3><div class="artist">Alma Dance Theater · 2015</div><div class="roles">Recording · Mixing</div><div class="listen pending">Link coming</div></div>
+    </a>
+  </div>
+</div></section>
+
+<section id="podcast"><div class="wrap">
+  <div class="sec-head"><h2>Podcast</h2><span class="sec-num mono">02 — HOST &amp; ENGINEER</span></div>
+  <div class="band">
+    <img src="assets/pr_logo.png" alt="Performance Revue logo">
+    <div>
+      <h3>Performance Revue <span style="color:var(--ink-dim);font-weight:400">· 2018–2021 · 3 seasons</span></h3>
+      <p>A set, an interview, and a breakdown of every joke — the creative process behind Chicago's premier comedians. Host · Recording · Mixing · Mastering · Videography · Editing.</p>
+      <div class="links mono">
+        <a href="https://podcasts.apple.com/us/podcast/performance-revue/id1440899122" target="_blank" rel="noopener">Apple Podcasts</a>
+        <a href="https://open.spotify.com/show/3sg7UlI3LUmDcGvsqybk8W" target="_blank" rel="noopener">Spotify</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="film"><div class="wrap">
+  <div class="sec-head"><h2>Film &amp; TV</h2><span class="sec-num mono">03 — SOUND</span></div>
+  <div class="row-credit"><div><h3>Green Lit</h3><div class="roles">Sound Mixer</div></div><div class="year mono">2018</div><a class="go pending" href="#">IMDB link coming</a></div>
+  <div class="row-credit"><div><h3>Tran Heist</h3><div class="roles">Sound Designer</div></div><div class="year mono">2019</div><a class="go pending" href="#">IMDB link coming</a></div>
+  <div class="row-credit"><div><h3>The Mighty Shrimp <span style="color:var(--ink-dim);font-weight:400">— A Tau Army Showcase</span></h3><div class="roles">Videographer / Editor</div></div><div class="year mono">&nbsp;</div><a class="go" href="https://www.youtube.com/watch?v=8Cts9lio4Ok" target="_blank" rel="noopener">Watch on YouTube</a></div>
+</div></section>
+
+<section id="specials"><div class="wrap">
+  <div class="sec-head"><h2>Comedy Specials</h2><span class="sec-num mono">04 — DIRECTOR</span></div>
+  <div class="row-credit"><div><h3><em>Khaos</em> — K.J. Whitehead</h3><div class="roles">Director — hour-long special filmed at The Lincoln Lodge</div></div><div class="year mono">2022</div><a class="go" href="https://open.spotify.com/album/78qnJyM9yo63NdcSkl4IwJ" target="_blank" rel="noopener">Listen</a></div>
+  <div class="row-credit"><div><h3><em>The Haggard Unicorn</em> — K.J. Whitehead</h3><div class="roles">Director — half-hour special</div></div><div class="year mono">2020</div><a class="go pending" href="#">Link coming</a></div>
+  <div class="row-credit"><div><h3><em>Wet Privilege</em> — Le Aboav</h3><div class="roles">Director — half-hour special</div></div><div class="year mono">2020</div><a class="go pending" href="#">Link coming</a></div>
+</div></section>
+
+<section id="shows"><div class="wrap">
+  <div class="sec-head"><h2>Ongoing Shows &amp; Productions</h2><span class="sec-num mono">05 — VIDEO</span></div>
+  <div class="row-credit"><div><h3>Strip Joker</h3><div class="roles">Videographer / Editor — monthly comedy showcase featuring a diverse array of BIPOC and LGBTQIA+ talent</div></div><div class="year mono">2017–20</div><a class="go" href="https://stripjokercomedy.com" target="_blank" rel="noopener">Visit</a></div>
+  <div class="row-credit"><div><h3>Las Locas</h3><div class="roles">Videographer / Editor — pop-up comedy showcase featuring latinx, female-identifying performers</div></div><div class="year mono">2017–19</div><a class="go" href="https://laslocascomedy.com" target="_blank" rel="noopener">Visit</a></div>
+  <div class="row-credit"><div><h3>Performance Revue <span style="color:var(--ink-dim)">(video)</span></h3><div class="roles">Videographer / Editor — three seasons, video versions on YouTube</div></div><div class="year mono">2018–21</div><a class="go" href="https://podcasts.apple.com/us/podcast/performance-revue/id1440899122" target="_blank" rel="noopener">Watch / Listen</a></div>
+</div></section>
+
+<section id="photography"><div class="wrap">
+  <div class="sec-head"><h2>Photography</h2><span class="sec-num mono">06 — STILLS</span></div>
+  <p style="color:var(--ink-dim);max-width:62ch;margin:-16px 0 32px">My first paid gigs were in the Chicago comedy scene as a photographer — thanks to the producers of The Kates, Strip Joker, Las Locas, Tuxedo Cat, and BAPS.</p>
+  <div class="photo-grid">
+    <figure><img src="assets/photo_stripjoker.jpg" alt="Strip Joker"><figcaption>Strip Joker · 2018</figcaption></figure>
+    <figure><img src="assets/photo_tuxcat.jpg" alt="Tuxedo Cat"><figcaption>Tuxedo Cat · 2018</figcaption></figure>
+    <figure><img src="assets/photo_laslocas.jpg" alt="Las Locas"><figcaption>Las Locas · 2019</figcaption></figure>
+    <figure><img src="assets/photo_baps.jpg" alt="BAPS"><figcaption>BAPS · 2018</figcaption></figure>
+    <figure><img src="assets/photo_tuxedocat2.jpg" alt="Tuxedo Cat"><figcaption>Tuxedo Cat · 2018</figcaption></figure>
+    <figure><img src="assets/photo_barcelona.jpg" alt="Barcelona"><figcaption>Barcelona · 2019</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <h2>Want your project on this page?</h2>
+  <p>Tell me what you're making — I'll handle the technical stuff.</p>
+  <a class="btn-solid" href="mailto:robertlittwin@gmail.com">Let's Get Started</a>
+</div></section>
+
+<footer><div class="wrap row">
+  <div class="sig"><img src="assets/signature_white.png" alt="Rob Littwin signature"></div>
+  <div>© 2026 Robert Littwin — Chicago, IL</div>
+  <div class="socials"><a href="https://www.instagram.com/robertlittwin" target="_blank" rel="noopener">Instagram</a><a href="https://twitter.com/robert_littwin" target="_blank" rel="noopener">Twitter</a><a href="https://podcasts.apple.com/us/podcast/performance-revue/id1440899122" target="_blank" rel="noopener">Performance Revue</a></div>
+</div></footer>
+
+</body>
+</html>
