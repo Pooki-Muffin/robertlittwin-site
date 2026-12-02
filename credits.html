@@ -70,8 +70,9 @@
   .row-credit .year{color:var(--accent);font-size:.78rem;letter-spacing:.1em}
   .row-credit .go{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(232,182,76,.35);padding:6px 14px;border-radius:3px;transition:.2s;white-space:nowrap}
   .row-credit .go:hover{background:var(--accent);color:#0e0f12}
+  .row-credit .golinks{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
   .row-credit .go.pending{color:var(--ink-dim);border-color:var(--line);pointer-events:none}
-  @media(max-width:700px){.row-credit{grid-template-columns:1fr;gap:8px}}
+  @media(max-width:700px){.row-credit{grid-template-columns:1fr;gap:8px}.row-credit .golinks{justify-content:flex-start}}
 
   .band{background:var(--bg2);border-radius:8px;border:1px solid var(--line);padding:36px 40px;display:grid;grid-template-columns:200px 1fr;gap:30px;align-items:center;margin-bottom:14px}
   .band img{border-radius:6px}
@@ -133,9 +134,9 @@
       <div class="art"><img src="assets/hollow.jpg" alt="Hollow cover"></div>
       <div class="body"><h3>Hollow</h3><div class="artist">Hope Littwin · 2020</div><div class="roles">Mixing · Mastering</div><div class="listen">hopelittwin.com →</div></div>
     </a>
-    <a class="album" href="#">
+    <a class="album" href="https://www.iamkjwhitehead.net/about-2" target="_blank" rel="noopener">
       <div class="art"><img src="assets/haggard.jpg" alt="The Haggard Unicorn cover"></div>
-      <div class="body"><h3>The Haggard Unicorn</h3><div class="artist">K.J. Whitehead · 2020</div><div class="roles">Producer · Recording · Mixing</div><div class="listen pending">Link coming</div></div>
+      <div class="body"><h3>The Haggard Unicorn</h3><div class="artist">K.J. Whitehead · 2020</div><div class="roles">Producer · Recording · Mixing</div><div class="listen">Listen via K.J.'s press kit →</div></div>
     </a>
     <a class="album" href="#">
       <div class="art"><img src="assets/cominghome.jpg" alt="Coming Home Soon cover"></div>
@@ -192,8 +193,8 @@
 
 <section id="specials"><div class="wrap">
   <div class="sec-head"><h2>Comedy Specials</h2><span class="sec-num mono">04 — DIRECTOR</span></div>
-  <div class="row-credit"><div><h3><em>Khaos</em> — K.J. Whitehead</h3><div class="roles">Director — hour-long special filmed at The Lincoln Lodge</div></div><div class="year mono">2022</div><a class="go" href="https://open.spotify.com/album/78qnJyM9yo63NdcSkl4IwJ" target="_blank" rel="noopener">Listen</a></div>
-  <div class="row-credit"><div><h3><em>The Haggard Unicorn</em> — K.J. Whitehead</h3><div class="roles">Director — half-hour special</div></div><div class="year mono">2020</div><a class="go pending" href="#">Link coming</a></div>
+  <div class="row-credit"><div><h3><em>Khaos</em> — K.J. Whitehead</h3><div class="roles">Director — hour-long special filmed at The Lincoln Lodge</div></div><div class="year mono">2022</div><div class="golinks"><a class="go" href="https://music.apple.com/us/album/khaos/1629583934" target="_blank" rel="noopener">Apple Music</a><a class="go" href="https://open.spotify.com/album/78qnJyM9yo63NdcSkl4IwJ" target="_blank" rel="noopener">Spotify</a><a class="go" href="https://chicagoreader.com/arts-culture/this-list-goes-to-11-our-critics-share-their-best-bets-for-chilly-nights/" target="_blank" rel="noopener">Chicago Reader</a></div></div>
+  <div class="row-credit"><div><h3><em>The Haggard Unicorn</em> — K.J. Whitehead</h3><div class="roles">Director — half-hour special, recorded live in Chicago</div></div><div class="year mono">2020</div><div class="golinks"><a class="go" href="https://windycitytimes.com/2020/01/14/comedy-the-haggard-unicorn-queer-trans-comic-talks-representation-hurdles/" target="_blank" rel="noopener">Windy City Times</a><a class="go" href="https://www.iamkjwhitehead.net/about-2" target="_blank" rel="noopener">Press kit</a></div></div>
   <div class="row-credit"><div><h3><em>Wet Privilege</em> — Le Aboav</h3><div class="roles">Director — half-hour special</div></div><div class="year mono">2020</div><a class="go pending" href="#">Link coming</a></div>
 </div></section>
 
