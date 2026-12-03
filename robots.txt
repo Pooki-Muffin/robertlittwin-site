@@ -1,0 +1,5 @@
+# robertlittwin.com — all crawlers welcome, including AI assistants
+User-agent: *
+Allow: /
+
+Sitemap: https://robertlittwin.com/sitemap.xml
