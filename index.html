@@ -46,6 +46,9 @@
   .kicker{color:var(--accent);letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;margin-bottom:22px}
   h1{font-size:clamp(2.4rem,5.4vw,4.1rem);line-height:1.06;font-weight:700;letter-spacing:-.01em;max-width:15ch}
   h1 em{font-style:normal;color:var(--accent)}
+  h1 em.shine{background:linear-gradient(100deg,#e8b64c 0%,#e8b64c 38%,#fff4d6 50%,#e8b64c 62%,#e8b64c 100%);background-size:260% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s ease-in-out infinite}
+  @keyframes shine{0%,35%{background-position:100% 0}75%,100%{background-position:0 0}}
+  @media (prefers-reduced-motion:reduce){h1 em.shine{animation:none}}
   .hero-sub{margin-top:24px;max-width:46ch;color:#c9c6bd;font-size:1.05rem}
   .hero-ctas{margin-top:38px;display:flex;gap:16px;flex-wrap:wrap}
   .btn{display:inline-block;padding:14px 30px;border-radius:3px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;transition:.2s}
@@ -57,6 +60,12 @@
   .wave{margin-top:70px;position:relative;height:74px;display:flex;align-items:center;gap:3px;opacity:.9;max-width:520px}
   .wave i{flex:1;height:100%;transform-origin:center;background:linear-gradient(to top,var(--accent),rgba(232,182,76,.25));border-radius:2px;animation:pulse 2.6s ease-in-out infinite}
   @keyframes pulse{0%,100%{transform:scaleY(var(--s,1))}50%{transform:scaleY(calc(var(--s,1)*.45))}}
+
+  .clients{padding:34px 0 38px;border-top:1px solid var(--line)}
+  .clients .label{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-dim);margin-bottom:16px}
+  .client-row{display:flex;flex-wrap:wrap;gap:10px 34px;align-items:baseline}
+  .client-row span{font-size:1.02rem;font-weight:600;color:#d8d5cc;letter-spacing:.01em;white-space:nowrap}
+  .clients .note{margin-top:14px;font-size:.75rem;color:var(--ink-dim)}
 
   section{padding:88px 0;border-top:1px solid var(--line)}
   .sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:44px;flex-wrap:wrap;gap:10px}
@@ -134,17 +143,25 @@
 <header>
   <div class="hero-bg"></div><div class="hero-fade"></div><div class="hero-fade2"></div>
   <div class="wrap">
-  <div class="kicker mono">Producer · Engineer · Sound Designer — Chicago</div>
-  <h1>I capture &amp; construct <em>sound</em>, video, and images.</h1>
-  <p class="hero-sub">Album production, live engineering, podcast recording, film &amp; TV sound, and presentation filming — handled end-to-end by one professional who's been taking audio gear apart since childhood.</p>
+  <div class="kicker mono">Audio Engineer · Video Producer — Chicago</div>
+  <h1>Audio wizardry for music, film &amp; stage. <em class="shine">Make it legendary.</em></h1>
+  <p class="hero-sub">Albums, podcasts, film sound, video and live events — recorded, mixed, edited, captioned and delivered by one experienced professional, including to Section 508 and WCAG&nbsp;2.1&nbsp;AA accessibility specs when you need it.</p>
   <div class="hero-ctas">
     <a class="btn btn-solid" href="#contact">Let's Get Started</a>
-    <a class="btn btn-ghost" href="#work">Hear the Work</a>
+    <a class="btn btn-ghost" href="#work">See the Work</a>
   </div>
   <div class="wave" aria-hidden="true">
     <i style="--s:.3"></i><i style="--s:.55"></i><i style="--s:.8"></i><i style="--s:.45"></i><i style="--s:1"></i><i style="--s:.65"></i><i style="--s:.35"></i><i style="--s:.9"></i><i style="--s:.5"></i><i style="--s:.75"></i><i style="--s:.3"></i><i style="--s:.6"></i><i style="--s:1"></i><i style="--s:.4"></i><i style="--s:.85"></i><i style="--s:.55"></i><i style="--s:.7"></i><i style="--s:.35"></i><i style="--s:.95"></i><i style="--s:.5"></i><i style="--s:.65"></i><i style="--s:.4"></i><i style="--s:.8"></i><i style="--s:.3"></i><i style="--s:.6"></i><i style="--s:.9"></i><i style="--s:.45"></i><i style="--s:.7"></i>
   </div>
 </div></header>
+
+<div class="clients"><div class="wrap">
+  <div class="label mono">Productions &amp; events for</div>
+  <div class="client-row">
+    <span>American Medical Association</span><span>Aon</span><span>Canon</span><span>Intuitive</span><span>71st Regional Emmy Awards</span><span>City of Chicago (MOPD)</span><span>Boys &amp; Girls Club of Chicago</span><span>Alma Dance Theater</span>
+  </div>
+  <div class="note">Corporate and awards events produced as lead technician with PSAV.</div>
+</div></div>
 
 <section id="services"><div class="wrap">
   <div class="sec-head"><h2>What I do</h2><span class="sec-num mono">01 — SERVICES</span></div>
