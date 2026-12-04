@@ -7,6 +7,8 @@ Booking: booking@robertlittwin.com
 ## Pages
 
 - [Home](https://robertlittwin.com/): services, selected credits, demo reels and photography
+- [Services](https://robertlittwin.com/services.html): music recording, mixing and mastering; podcasts; film and TV sound; video production and editing; live shows and events; accessible captioned delivery; how projects work
+- [About](https://robertlittwin.com/about.html): background, career highlights and timeline
 - [Credits & Work](https://robertlittwin.com/credits.html): full list of albums, scores, podcasts, film and TV, comedy specials and photography, with links to the work
 
 ## Selected credits
