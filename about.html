@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Robert Littwin | Chicago Audio Engineer &amp; Video Producer</title>
+<meta name="description" content="Rob Littwin is a Chicago audio engineer and video producer: albums, podcasts, comedy specials, live events and the City of Chicago's MOPD All Access podcast.">
+<link rel="canonical" href="https://robertlittwin.com/about.html">
+<meta property="og:title" content="About Robert Littwin | Chicago Audio Engineer &amp; Video Producer">
+<meta property="og:description" content="Rob Littwin is a Chicago audio engineer and video producer: albums, podcasts, comedy specials, live events and the City of Chicago's MOPD All Access podcast.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://robertlittwin.com/about.html">
+<meta property="og:image" content="https://robertlittwin.com/assets/headshot12.jpg">
+<meta property="og:site_name" content="Robert Littwin">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0f12">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+  :root{
+    --bg:#0e0f12; --bg2:#16181d; --panel:#1c1f26;
+    --ink:#eceae4; --ink-dim:#9a9890;
+    --accent:#e8b64c; --accent-soft:rgba(232,182,76,.14);
+    --line:rgba(236,234,228,.09);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .mono{font-family:'SF Mono','Cascadia Code',Menlo,Consolas,monospace}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(14,15,18,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo img{height:44px;width:auto}
+  .nav-links{display:flex;gap:26px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim)}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-links a.active{color:var(--accent)}
+  .nav-cta{border:1px solid var(--accent);color:var(--accent);padding:8px 18px;border-radius:3px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;transition:.2s}
+  .nav-cta:hover{background:var(--accent);color:#0e0f12}
+
+  .kicker{color:var(--accent);letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;margin-bottom:22px}
+  h1{font-size:clamp(2.3rem,5vw,3.8rem);line-height:1.06;font-weight:700;letter-spacing:-.01em;max-width:17ch}
+  h1 em{font-style:normal;color:var(--accent)}
+  h1 em.shine{background:linear-gradient(100deg,#e8b64c 0%,#e8b64c 38%,#fff4d6 50%,#e8b64c 62%,#e8b64c 100%);background-size:260% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s ease-in-out infinite}
+  @keyframes shine{0%,35%{background-position:100% 0}75%,100%{background-position:0 0}}
+  @media (prefers-reduced-motion:reduce){h1 em.shine{animation:none}}
+  .lede{margin-top:24px;max-width:54ch;color:#c9c6bd;font-size:1.08rem}
+  .btn{display:inline-block;padding:14px 30px;border-radius:3px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;transition:.2s}
+  .btn-solid{background:var(--accent);color:#0e0f12;font-weight:700}
+  .btn-solid:hover{filter:brightness(1.1)}
+  .btn-ghost{border:1px solid rgba(236,234,228,.35);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+  .ctas{margin-top:34px;display:flex;gap:16px;flex-wrap:wrap}
+
+  section{padding:84px 0;border-top:1px solid var(--line)}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:40px;flex-wrap:wrap;gap:10px}
+  h2{font-size:1.7rem;font-weight:700;letter-spacing:-.01em}
+  .sec-num{color:var(--ink-dim);font-size:.75rem;letter-spacing:.2em}
+
+  .contact{text-align:center;padding:110px 0;position:relative;overflow:hidden}
+  .contact::before{content:"";position:absolute;inset:0;background:url("assets/headshot12.jpg") center 30% / cover no-repeat;opacity:.25}
+  .contact::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 100% at 50% 100%, rgba(14,15,18,.2), var(--bg) 90%)}
+  .contact .wrap{position:relative;z-index:2}
+  .contact h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;max-width:20ch;margin:0 auto 18px}
+  .contact p{color:#c9c6bd;margin-bottom:36px}
+
+  footer{border-top:1px solid var(--line);padding:34px 0;color:var(--ink-dim);font-size:.8rem}
+  footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}
+  footer .socials{display:flex;gap:20px}
+  footer a:hover{color:var(--accent)}
+  footer .sig img{height:40px;width:auto;opacity:.8}
+  @media(max-width:760px){.nav-links{display:none}}
+
+  .about-hero{position:relative;min-height:520px;padding:110px 0 80px;background:#050506;overflow:hidden}
+  .about-hero .bg{position:absolute;inset:0;background:url("assets/headshot12.jpg") 70% 30% / cover no-repeat}
+  .about-hero .fade{position:absolute;inset:0;background:linear-gradient(90deg,#050506 25%,rgba(5,5,6,.65) 50%,rgba(5,5,6,0) 75%),linear-gradient(0deg,var(--bg) 0%,transparent 35%)}
+  .about-hero .wrap{position:relative;z-index:2}
+  .story{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:start}
+  .prose p{color:#d3d0c7;font-size:1.03rem;max-width:62ch}
+  .prose p + p{margin-top:18px}
+  .prose strong{color:var(--ink)}
+  .side{display:grid;gap:14px;position:sticky;top:90px}
+  .fact{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+  .fact b{display:block;font-size:1.35rem;color:var(--accent)}
+  .fact span{font-size:.85rem;color:var(--ink-dim)}
+  @media(max-width:860px){.story{grid-template-columns:1fr}.side{position:static}}
+  @media(max-width:700px){.about-hero .bg{background-position:80% 30%;opacity:.45}}
+  .timeline{display:grid;gap:0}
+  .t-row{display:grid;grid-template-columns:140px 1fr;gap:24px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .t-row:last-child{border-bottom:none}
+  .t-year{color:var(--accent);font-size:.8rem;letter-spacing:.12em}
+  .t-row h3{font-size:1.02rem}
+  .t-row p{color:var(--ink-dim);font-size:.9rem;margin-top:3px}
+  @media(max-width:600px){.t-row{grid-template-columns:1fr;gap:4px}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AboutPage","url":"https://robertlittwin.com/about.html","name":"About Robert Littwin","mainEntity":{"@id":"https://robertlittwin.com/#person","@type":"Person","name":"Robert Littwin","alumniOf":{"@type":"CollegeOrUniversity","name":"Full Sail University"}}}
+</script>
+</head>
+<body>
+
+<nav><div class="wrap nav-inner">
+  <a class="logo" href="index.html"><img src="assets/signature_white.png" alt="Rob Littwin"></a>
+  <div class="nav-links">
+    <a href="services.html">Services</a><a href="index.html#work">Work</a><a href="index.html#reels">Reels</a><a class="active" href="about.html">About</a><a href="credits.html">Credits</a>
+  </div>
+  <a class="nav-cta" href="#contact">Hire Me</a>
+</div></nav>
+
+<header class="about-hero">
+  <div class="bg"></div><div class="fade"></div>
+  <div class="wrap">
+  <div class="kicker mono">About — Rob Littwin</div>
+  <h1>I've been taking audio gear apart <em class="shine">since I was a kid.</em></h1>
+  <p class="lede">Now I put it to work for musicians, comedians, filmmakers, nonprofits and the City of Chicago. One hire who covers both sound and picture.</p>
+</div></header>
+
+<section id="story"><div class="wrap story">
+  <div class="prose">
+    <p>I'm Rob, a Chicago audio engineer and video producer. I've spent two decades on DAWs and boards and more than ten years behind cameras and edit bays, which I've been told is a rare combination. It means one person can record your album, shoot your special, cut your podcast and hand it all back mixed, captioned and ready to release.</p>
+    <p>I got my start in photography, shooting showcases all over Chicago. That led to filming live events, then recording and editing video, all while tracking and mixing records on the side. In 2018 I launched <strong>Performance Revue</strong>, a podcast and video series breaking down how Chicago's best comedians build their sets. I hosted, shot, edited and mixed all 42 episodes, and it grew to 24,000+ views and 31,000+ downloads without a dollar spent on ads. The audience has more than tripled since 2021, years after the last new episode.</p>
+    <p>From 2019 to 2021 I was a lead technician at <strong>PSAV</strong>, running video, audio, lighting and streaming for live, virtual and hybrid events for clients like the American Medical Association, Aon, Canon and the 71st Regional Emmy Awards, sometimes five events at once.</p>
+    <p>Since then I've produced a 30-minute fundraising film for the nonprofit <strong>Forte</strong>, co-produced the City of Chicago's <strong>MOPD All Access</strong> podcast to full accessibility specs, and directed comedy specials for K.J. Whitehead and Le Aboav. I also have a knack for getting people who've never been on camera, from physicians to first-timers, to relax and sound like themselves.</p>
+    <p>I spent the last few years as a full-time dad (still am), taking projects as they fit. Now I'm back to taking on work full time. If you want an experienced pro who cares about the details, <a href="mailto:booking@robertlittwin.com?subject=Project%20inquiry" style="color:var(--accent);border-bottom:1px solid rgba(232,182,76,.4)">let's talk</a>.</p>
+  </div>
+  <div class="side">
+    <div class="fact"><b>20+ years</b><span>on DAWs and boards</span></div>
+    <div class="fact"><b>10+ years</b><span>behind cameras and edit bays</span></div>
+    <div class="fact"><b>10 albums</b><span>produced, mixed or mastered</span></div>
+    <div class="fact"><b>Full Sail University</b><span>alum</span></div>
+  </div>
+</div></section>
+
+<section id="path"><div class="wrap">
+  <div class="sec-head"><h2>Highlights</h2><span class="sec-num mono">THE ROAD SO FAR</span></div>
+  <div class="timeline">
+    <div class="t-row"><div class="t-year mono">2015 — now</div><div><h3>Freelance audio engineer, video producer and photographer</h3><p>Albums, dance scores, comedy specials, music videos, performer reels and showcase photography across Chicago.</p></div></div>
+    <div class="t-row"><div class="t-year mono">2018 — now</div><div><h3>Performance Revue</h3><p>Creator, host, producer, engineer and art director of a 42-episode comedy interview series.</p></div></div>
+    <div class="t-row"><div class="t-year mono">2019 — 2021</div><div><h3>Lead Technician, PSAV</h3><p>Live, virtual and hybrid events for the AMA, Aon, Canon, Intuitive and the 71st Regional Emmy Awards.</p></div></div>
+    <div class="t-row"><div class="t-year mono">2021 — 2022</div><div><h3>Forte fundraising film</h3><p>Produced and directed: four studio recordings, four music videos and interview testimonials.</p></div></div>
+    <div class="t-row"><div class="t-year mono">2022</div><div><h3>K.J. Whitehead, <em>Khaos</em></h3><p>Produced, recorded and mixed the album; directed the comedy special.</p></div></div>
+    <div class="t-row"><div class="t-year mono">2023</div><div><h3>MOPD All Access, City of Chicago</h3><p>Producer, recording engineer and editor on episodes 1 and 2, delivered to Section 508 and WCAG 2.1 AA.</p></div></div>
+  </div>
+  <div class="ctas"><a class="btn btn-ghost" href="credits.html">Full credits</a><a class="btn btn-ghost" href="services.html">Services</a></div>
+</div></section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+  <h2>Got a project? Let's make it iconic.</h2>
+  <p>Tell me what you're making, when it's due, and where it's headed. I'll get back to you with a plan.</p>
+  <a class="btn btn-solid" href="mailto:booking@robertlittwin.com?subject=Project%20inquiry">Email booking@robertlittwin.com</a>
+</div></section>
+
+<footer><div class="wrap row">
+  <div class="sig"><img src="assets/signature_white.png" alt="Rob Littwin signature"></div>
+  <div>© 2026 Robert Littwin — Chicago, IL</div>
+  <div class="socials"><a href="https://www.instagram.com/robertlittwin" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/robert-littwin" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@AudioEngineerRob" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/performance-revue/id1440899122" target="_blank" rel="noopener">Performance Revue</a></div>
+</div></footer>
+
+</body>
+</html>
